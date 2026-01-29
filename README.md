@@ -30,8 +30,12 @@ I enjoy turning ideas into working products and continuously improving my proble
 ---
 
 ## 📫 Connect With Me
-- 💼 LinkedIn: *(add your link here)*  
-- ✉️ Email: *(add your email here)*  
+- 💼 LinkedIn:  [Nikhil Halambi](https://www.linkedin.com/in/nikhil-halambi-57a439290/)  
+- ✉️ Email: [halambinikhil@gmail.com](mailto:halambinikhil@gmail.-com)
+
+
+
+  
 
 ---
 
