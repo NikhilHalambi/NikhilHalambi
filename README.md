@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi 👋, I'm Nikhil
 
-<!--
-**NikhilHalambi/NikhilHalambi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 A Computer Science student exploring **software engineering, backend systems, and scalable applications**.  
+I enjoy turning ideas into working products and continuously improving my problem-solving skills.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 Tech Stack
+
+### 💻 Languages & Tools
+- **Python** – backend logic, scripting, APIs  
+- **C** – fundamentals, data structures, performance-focused code  
+- **React** – modern UI development  
+- **SQL** – relational databases & queries  
+
+---
+
+## 🔧 What I'm Working On
+- Building real-world projects to strengthen core CS concepts  
+- Learning backend frameworks and system design  
+- Improving problem-solving & coding consistency  
+
+---
+
+## 📈 Goals
+- Become a strong full-stack / backend engineer  
+- Build scalable, production-ready applications  
+- Grow through hands-on projects and internships  
+
+---
+
+## 📫 Connect With Me
+- 💼 LinkedIn: *(add your link here)*  
+- ✉️ Email: *(add your email here)*  
+
+---
+
+⭐ *Always learning. Always building.*
